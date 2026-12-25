@@ -13,9 +13,9 @@ class Solution {
     public void nextPermutation(int[] nums) {
         int ind = -1;
         int n = nums.length;
-        for(int i=n-1 ; i>=1 ; i--)
+        for(int i=n-1 ; i>0 ; i--)
         {
-            if(nums[i]>nums[i-1])
+            if(nums[i-1]<nums[i])
             {
                 ind = i-1;
                 break;
